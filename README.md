@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Said</h1>
-<h3 align="center">Backend Engineer | ASP.NET Core | .NET </h3>
+<h3 align="center">Backend Developer | ASP.NET Core | .NET </h3>
 
 <p align="center">
 Backend developer focused on building scalable RESTful APIs using ASP.NET Core and .NET.
